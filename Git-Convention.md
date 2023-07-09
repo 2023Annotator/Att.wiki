@@ -5,7 +5,7 @@ Type | Subject
 [FEAT] | 새로운 기능 및 UI 추가
 [FIX] | 기존 기능 및 UI 수정
 [BUILD] | 빌드 관련 파일 수정
-[ASSET] | UI Design 변경
+[ASSET] | 디자인 관련 요소 추가
 [STYLE] | 스타일 (코드 형식, 세미콜론 추가: 비즈니스 로직에 변경 없는 경우)
 [REFACTOR] | 코드 리팩토링
 [COMMENT] | 주석 추가
